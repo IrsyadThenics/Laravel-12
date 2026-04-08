@@ -17,7 +17,7 @@
         
         <div class="group relative p-8 bg-black/40 border border-lime-900/30 hover:border-[#ccff00] transition-all duration-500 backdrop-blur-sm overflow-hidden">
             <div class="absolute top-0 right-0 p-2 text-[8px] text-lime-900 font-mono group-hover:text-[#ccff00]">
-                ID: 01_SCHED
+                
             </div>
             
             <div class="mb-6">
@@ -27,10 +27,10 @@
             </div>
             
             <h3 class="text-xl font-neon font-bold text-white mb-4 group-hover:lime-text transition-colors">
-                REAL-TIME_SYNC
+                UP-TO-DATE
             </h3>
             <p class="text-gray-400 text-xs leading-relaxed font-mono">
-                Sinkronisasi jadwal instan. Lihat ketersediaan lapangan secara presisi tanpa risiko jadwal ganda (overlap).
+                Kami menyediakan pemantauan jadwal yang selalu up-to-date, memungkinkan Anda untuk membuat keputusan reservasi yang tepat waktu.
             </p>
             
             <div class="mt-6 h-1 w-0 bg-[#ccff00] group-hover:w-full transition-all duration-500"></div>
@@ -38,7 +38,7 @@
 
         <div class="group relative p-8 bg-black/40 border border-lime-900/30 hover:border-[#ccff00] transition-all duration-500 backdrop-blur-sm overflow-hidden">
             <div class="absolute top-0 right-0 p-2 text-[8px] text-lime-900 font-mono group-hover:text-[#ccff00]">
-                ID: 02_PROTO
+                
             </div>
 
             <div class="mb-6">
@@ -48,35 +48,16 @@
             </div>
             
             <h3 class="text-xl font-neon font-bold text-white mb-4 group-hover:lime-text transition-colors">
-                INSTANT_ACCESS
+                SISTEM_MATCHING
             </h3>
             <p class="text-gray-400 text-xs leading-relaxed font-mono">
-                Protokol booking otomatis 24/7. Reservasi dikonfirmasi dalam milidetik setelah validasi sistem selesai.
+                Sistem kami bisa menemukan teman bermain Anda berdasarkan preferensi dan jadwal yang tersedia.
             </p>
             
             <div class="mt-6 h-1 w-0 bg-[#ccff00] group-hover:w-full transition-all duration-500"></div>
         </div>
 
-        <div class="group relative p-8 bg-black/40 border border-lime-900/30 hover:border-[#ccff00] transition-all duration-500 backdrop-blur-sm overflow-hidden">
-            <div class="absolute top-0 right-0 p-2 text-[8px] text-lime-900 font-mono group-hover:text-[#ccff00]">
-                ID: 03_AUTH
-            </div>
-
-            <div class="mb-6">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 lime-text" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                </svg>
-            </div>
-            
-            <h3 class="text-xl font-neon font-bold text-white mb-4 group-hover:lime-text transition-colors">
-                SECURE_GATEWAY
-            </h3>
-            <p class="text-gray-400 text-xs leading-relaxed font-mono">
-                Autentikasi kode QR unik untuk setiap reservasi. Keamanan data pengguna terenkripsi dalam jaringan ARENAGRID.
-            </p>
-            
-            <div class="mt-6 h-1 w-0 bg-[#ccff00] group-hover:w-full transition-all duration-500"></div>
-        </div>
+        
 
     </div>
 
@@ -84,9 +65,9 @@
         <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-[#030400] px-4 font-mono text-[10px] text-lime-500 uppercase tracking-widest">
             Ready to Initialize?
         </div>
-        <h2 class="text-2xl font-neon text-white mb-6 tracking-tighter">MASUK KE DALAM GRID SEKARANG</h2>
-        <a href="/register" class="inline-block lime-border px-10 py-3 font-neon text-xs tracking-[0.2em] text-[#ccff00] hover:bg-[#ccff00] hover:text-black hover:shadow-[0_0_20px_#ccff00] transition-all duration-300">
-            REGISTER_ACCOUNT
+        <h2 class="text-2xl font-neon text-white mb-6 tracking-tighter">MASUK KE DALAM DASHBOARD SEKARANG</h2>
+        <a href="{{ route('admins.index') }}" class="inline-block lime-border px-10 py-3 font-neon text-xs tracking-[0.2em] text-[#ccff00] hover:bg-[#ccff00] hover:text-black hover:shadow-[0_0_20px_#ccff00] transition-all duration-300">
+            START NOW
         </a>
     </div>
 </div>

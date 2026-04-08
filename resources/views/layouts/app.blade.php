@@ -34,10 +34,10 @@
 
     <nav class="fixed w-full z-50 py-4 px-8 border-b border-lime-500/20 bg-black/80 backdrop-blur-md flex justify-between items-center">
         <a href="/" class="text-xl font-neon font-bold text-[#ccff00] tracking-tighter">
-            ARENA<span class="text-white">GRID_</span>
+            E<span class="text-white">-RESERVE_</span>
         </a>
         <div class="hidden md:flex items-center space-x-8 text-[10px] tracking-[0.2em] uppercase">
-            <a href="/" class="hover:text-[#ccff00] transition {{ request()->is('/') ? 'lime-text' : '' }}">Dashboard</a>
+            <a href="/" class="hover:text-[#ccff00] transition {{ request()->is('home') ? 'lime-text' : '' }}">Home</a>
             <a href="/about" class="hover:text-[#ccff00] transition {{ request()->is('about') ? 'lime-text' : '' }}">About</a>
             <a href="/contact" class="hover:text-[#ccff00] transition {{ request()->is('contact') ? 'lime-text' : '' }}">Contact</a>
             <a href="/HalamanFitur" class="lime-border px-4 py-1 rounded-sm hover:bg-[#ccff00] hover:text-black transition">Fitur</a>
@@ -47,7 +47,7 @@
     <main class="flex-grow pt-24">@yield('content')</main>
 
     <footer class="p-8 border-t border-lime-900/30 text-center text-[10px] text-lime-900 font-neon">
-        SYSTEM_STATUS: OPERATIONAL // TERMINAL_ID: 00-2026
+        Copyright © 2023 E-Reserv. All rights reserved.
     </footer>
 </body>
 </html>
